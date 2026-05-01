@@ -1,19 +1,14 @@
 def eh_primo(n: int) -> bool:
-    """
-    Verifica se um número é primo.
+    """Determina se um número inteiro é primo.
 
-    Implementa o algoritmo de verificação otimizado usando a propriedade
-    de que todos os primos maiores que 3 têm a forma 6k ± 1.
+    A verificação usa uma abordagem otimizada que elimina múltiplos de 2 e 3
+    e testa apenas divisores da forma 6k ± 1 até a raiz quadrada de n.
 
     Args:
         n: Número inteiro a ser verificado.
 
     Returns:
-        True se n é primo, False caso contrário.
-
-    Complexity:
-        Time: O(√n)
-        Space: O(1)
+        bool: True se n for primo, False caso contrário.
     """
     # Números menores ou iguais a 1 não são primos
     if n <= 1:

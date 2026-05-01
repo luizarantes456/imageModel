@@ -2,17 +2,16 @@ from typing import Iterable, Tuple
 
 
 def calculate_list_statistics(numbers: Iterable[float]) -> Tuple[float, float, float, float]:
-    """
-    Calculate total, mean, maximum, and minimum values for a sequence of numbers.
+    """Calcula total, média, valor máximo e valor mínimo de uma sequência de números.
 
     Args:
-        numbers: An iterable of numeric values.
+        numbers: Um iterável de valores numéricos.
 
     Returns:
-        A tuple containing (total, mean, maximum, minimum).
+        Tuple[float, float, float, float]: Uma tupla contendo (total, média, máximo, mínimo).
 
     Raises:
-        ValueError: If the input sequence is empty.
+        ValueError: Se a sequência de entrada estiver vazia.
     """
     values = list(numbers)
     if not values:
